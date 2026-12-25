@@ -1,0 +1,183 @@
+{
+  "channel": "THE THIN LINE TV",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "shared": {
+    "ink": "#14142B",
+    "paper": "#FFFDF6",
+    "thin_line": "#FFC91F",
+    "tv_red": "#EF3E36",
+    "sofa": "#F0604D",
+    "studio_wall": "#17616B",
+    "outline_px_at_scale_1": 9,
+    "limb_px_at_scale_1": 15,
+    "head": "near-circle, radius 100 units, drawn slightly wobbly",
+    "eyes": "tall ink ovals 11x18 units, small white glint",
+    "origin": "hip = (0,0); head centre (0,-302); feet (+-34,170)"
+  },
+  "anchors": [
+    {
+      "id": "dash",
+      "name": "DASH",
+      "ethnicity": "White",
+      "role": "Host",
+      "sarcasm": 4,
+      "personality": "Deadpan. Reads chaos like a grocery list. His one hair sparks when news breaks.",
+      "sample_line": "That is not ideal.",
+      "look": "Bald, one curly S-shaped hair with a yellow ball on the tip. Flat straight eyebrows, flat mouth.",
+      "skin": "#F8DCC2",
+      "suit": "#233A7A",
+      "tie": "#FFC91F",
+      "caption_colour": "#FFC91F",
+      "voice": {
+        "engine": "Kokoro",
+        "id": "am_michael",
+        "lang": "en-us",
+        "speed": 1.05
+      },
+      "poses": [
+        "anchors/dash/dash_neutral",
+        "anchors/dash/dash_talk",
+        "anchors/dash/dash_happy",
+        "anchors/dash/dash_shocked",
+        "anchors/dash/dash_angry",
+        "anchors/dash/dash_sad",
+        "anchors/dash/dash_reporting",
+        "anchors/dash/dash_sitting",
+        "anchors/dash/dash_blink",
+        "anchors/dash/dash_signature"
+      ]
+    },
+    {
+      "id": "dot",
+      "name": "DOT",
+      "ethnicity": "Black",
+      "role": "Fact-checker",
+      "sarcasm": 2,
+      "personality": "Kind, precise, unbribable. Stamps TRUE or FALSE. Never lets a number slide.",
+      "sample_line": "Fact check: true.",
+      "look": "Purple hair in a bumpy puff on top, orange round glasses. Holds a sheet of notes.",
+      "skin": "#A9714A",
+      "suit": "#46C7A4",
+      "tie": null,
+      "caption_colour": "#5FE3BE",
+      "voice": {
+        "engine": "Kokoro",
+        "id": "af_heart",
+        "lang": "en-us",
+        "speed": 1.15
+      },
+      "poses": [
+        "anchors/dot/dot_neutral",
+        "anchors/dot/dot_talk",
+        "anchors/dot/dot_happy",
+        "anchors/dot/dot_shocked",
+        "anchors/dot/dot_angry",
+        "anchors/dot/dot_sad",
+        "anchors/dot/dot_reporting",
+        "anchors/dot/dot_sitting",
+        "anchors/dot/dot_blink",
+        "anchors/dot/dot_signature"
+      ]
+    },
+    {
+      "id": "tara",
+      "name": "TARA",
+      "ethnicity": "Indian",
+      "role": "Correspondent",
+      "sarcasm": 5,
+      "personality": "Unimpressed by everything. Says what the comments are thinking.",
+      "sample_line": "So, still not walking distance.",
+      "look": "Long dark plum hair with a side part, half-lidded eyes, one eyebrow raised, gold hoops, small gold nose stud. Holds a phone.",
+      "skin": "#D2A06F",
+      "suit": "#C6327E",
+      "tie": null,
+      "caption_colour": "#FF7DBB",
+      "voice": {
+        "engine": "Kokoro",
+        "id": "bf_emma",
+        "lang": "en-gb",
+        "speed": 1.05
+      },
+      "poses": [
+        "anchors/tara/tara_neutral",
+        "anchors/tara/tara_talk",
+        "anchors/tara/tara_happy",
+        "anchors/tara/tara_shocked",
+        "anchors/tara/tara_angry",
+        "anchors/tara/tara_sad",
+        "anchors/tara/tara_reporting",
+        "anchors/tara/tara_sitting",
+        "anchors/tara/tara_blink",
+        "anchors/tara/tara_signature"
+      ]
+    },
+    {
+      "id": "jin",
+      "name": "JIN",
+      "ethnicity": "East Asian",
+      "role": "Breaking news",
+      "sarcasm": 1,
+      "personality": "Six coffees in. Shouts first, breathes later, means every word.",
+      "sample_line": "Breaking! The moon just pulled up!",
+      "look": "Dark spiky hair with cyan tips, yellow headphones, eyes 28% bigger than the others. Holds an energy drink.",
+      "skin": "#F4D0A0",
+      "suit": "#FF8A2B",
+      "tie": null,
+      "caption_colour": "#FFA04D",
+      "voice": {
+        "engine": "Kokoro",
+        "id": "am_puck",
+        "lang": "en-us",
+        "speed": 1.18
+      },
+      "poses": [
+        "anchors/jin/jin_neutral",
+        "anchors/jin/jin_talk",
+        "anchors/jin/jin_happy",
+        "anchors/jin/jin_shocked",
+        "anchors/jin/jin_angry",
+        "anchors/jin/jin_sad",
+        "anchors/jin/jin_reporting",
+        "anchors/jin/jin_sitting",
+        "anchors/jin/jin_blink",
+        "anchors/jin/jin_signature"
+      ]
+    },
+    {
+      "id": "omar",
+      "name": "OMAR",
+      "ethnicity": "Arab",
+      "role": "Explainer",
+      "sarcasm": 3,
+      "personality": "Patient and warm, tea in hand. Every lesson ends in a dad joke.",
+      "sample_line": "Some months, it forgets to call. Like my son.",
+      "look": "Silver swept hair, thick silver moustache, heavy black eyebrows, red bow tie. Holds a small glass of tea.",
+      "skin": "#DFAE7C",
+      "suit": "#7D5B45",
+      "tie": null,
+      "caption_colour": "#9FD4FF",
+      "voice": {
+        "engine": "Kokoro",
+        "id": "bm_george",
+        "lang": "en-gb",
+        "speed": 1.05
+      },
+      "poses": [
+        "anchors/omar/omar_neutral",
+        "anchors/omar/omar_talk",
+        "anchors/omar/omar_happy",
+        "anchors/omar/omar_shocked",
+        "anchors/omar/omar_angry",
+        "anchors/omar/omar_sad",
+        "anchors/omar/omar_reporting",
+        "anchors/omar/omar_sitting",
+        "anchors/omar/omar_blink",
+        "anchors/omar/omar_signature"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+FIRST TIME ONLY
+Read AGENTS.md. Run "python setup.py", then "python verify.py". Show me the verify result. If anything is DIFFERENT, fix the setup only: never change engine/, the voices or the drawings.
+
+EVERY DAY
+Make today's three videos. Follow DAILY.md from start to finish and put the MP4s in output/. Keep the anchors, voices, intro and style exactly as they are.
