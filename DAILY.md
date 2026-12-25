@@ -8,7 +8,7 @@ The owner asked for finished videos, so do not wait for script approval. He appr
 
 ## 2. Pick three stories (about 25-40 web calls in total, hard limit 100)
 - From the last 48 hours. Mix: one India story, one world, business or tech story, one science or "wait, what?" story. If a slot has nothing good, use another kind.
-- Nothing in history.json, and no repeat of its hooks.
+- Nothing in history.json, and no repeat of its hooks. Before picking stories, list the files in the Google Drive output folder (`Thin Line TV - Daily Videos`) and skip any story already covered there, including files starting with `"claude"`.
 - Open and read the pages, not only search snippets. Each fact needs two independent reputable outlets, or one primary source (agency, company filing, paper, official data). X/Twitter only for spotting stories.
 - Avoid deaths, attacks, disasters, abuse, medical advice, stock tips, private people, and rumours about anyone. Politics only as neutral facts, with both sides' positions where they differ.
 - Keep every hedge: "reports", "plans to", "almost certainly", "up to". Check dates, units and what each percentage is a percentage OF.
