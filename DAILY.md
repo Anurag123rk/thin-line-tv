@@ -8,7 +8,7 @@ The owner asked for finished videos, so do not wait for script approval. He appr
 
 ## 2. Pick three stories (about 25-40 web calls in total, hard limit 100)
 - From the last 48 hours. Mix: one India story, one world, business or tech story, one science or "wait, what?" story. If a slot has nothing good, use another kind.
-- Nothing in history.json, and no repeat of its hooks. Before picking stories, list the files in the Google Drive output folder (`Thin Line TV - Daily Videos`) and skip any story already covered there, including files starting with `"claude"` or `"antigravity"`.
+- Nothing in history.json, and no repeat of its hooks. Before picking stories, list the files in the Google Drive output folder (the one named in `drive_folder.json`) and skip any story already covered there, whichever maker's name they start with.
 - Open and read the pages, not only search snippets. Each fact needs two independent reputable outlets, or one primary source (agency, company filing, paper, official data). X/Twitter only for spotting stories.
 - Avoid deaths, attacks, disasters, abuse, medical advice, stock tips, private people, and rumours about anyone. Politics only as neutral facts, with both sides' positions where they differ.
 - Keep every hedge: "reports", "plans to", "almost certainly", "up to". Check dates, units and what each percentage is a percentage OF.
@@ -27,7 +27,8 @@ The owner asked for finished videos, so do not wait for script approval. He appr
 3. Write scenes.py: new sets and props drawn in the kit's style (ink outlines, flat colour). Tie every beat to `cue('word','line id')`. Set CAMS, SHAKES, SRC, cards, MUTE, SFX, END_CARD, F, ready(globals()).
 4. `python3 check.py stills` and LOOK at every sheet. Fix, and look again.
 5. `python3 audio.py && python3 build.py` (build.py already runs audio and render; do not pass --voice, it would discard corrected timings). Then `python3 check.py final`.
-6. Copy episode.mp4 to `output/antigravity <YYYY-MM-DD> <1|2|3> - <Short title>.mp4` and hand it over straight away (or upload to Drive), then start the next one. In a chat, send the file. On the owner's computer, put it in this folder's `output/`.
+6. Copy episode.mp4 to `<maker> <YYYY-MM-DD> <1|2|3> - <Short title>.mp4` (maker: antigravity, claude or muse, whichever you are) and hand it over straight away, then start the next one. In a chat, send the file. On the owner's computer, put it in this folder's `output/`.
+7. If you can write to the owner's Google Drive, also save the finished video in the folder whose ID is in `drive_folder.json`. Run `git pull` first, or read the file on GitHub, because the owner changes it from the ReelSync app. File names start with the maker, so the owner can tell them apart: `antigravity <YYYY-MM-DD> <1|2|3> - <Title>.mp4`, `claude <YYYY-MM-DD> ...` or `muse <YYYY-MM-DD> ...`. Antigravity and Claude make three a day by themselves. Muse makes videos only when the owner asks for them, never on a schedule. Only add files: never rename, move or delete anything there. ReelSync posts from this folder by itself, so save only finished, fact-checked videos.
 
 ## What goes wrong (check for each)
 - Logo bug sits at y=232, name card y=1300, captions y=1465, follow-object strips y=300-430. Stamps and signs belong at y=450-700 and must not cover faces, the bug or the source chip.
